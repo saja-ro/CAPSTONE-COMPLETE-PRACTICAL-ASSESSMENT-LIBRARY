@@ -1,5 +1,7 @@
 # CAPSTONE – COMPLETE PRACTICAL ASSESSMENT LIBRARY
 
+By Saja (saja-ro)
+
 
 Every scenario folder has:
 - 1 Storyboard and Wireframe
