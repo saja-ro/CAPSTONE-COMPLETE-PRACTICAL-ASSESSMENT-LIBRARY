@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<movements>
+  <movement id="1">
+    <name>Name 1</name>
+    <phone>0500000001</phone>
+    <product>Paper</product>
+    <movement_type>IN</movement_type>
+    <quantity>5</quantity>
+  </movement>
+  <movement id="2">
+    <name>Name 2</name>
+    <phone>0500000002</phone>
+    <product>Pens</product>
+    <movement_type>IN</movement_type>
+    <quantity>5</quantity>
+  </movement>
+</movements>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<orders>
+  <order id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <bakery_item>Bread</bakery_item>
+    <quantity>2</quantity>
+    <collection_date>2027-02-10</collection_date>
+  </order>
+  <order id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <bakery_item>Cake</bakery_item>
+    <quantity>2</quantity>
+    <collection_date>2027-02-10</collection_date>
+  </order>
+</orders>

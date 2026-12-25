@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<registrations>
+  <registration id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <course>Web Design</course>
+  </registration>
+  <registration id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <course>Database Basics</course>
+  </registration>
+</registrations>

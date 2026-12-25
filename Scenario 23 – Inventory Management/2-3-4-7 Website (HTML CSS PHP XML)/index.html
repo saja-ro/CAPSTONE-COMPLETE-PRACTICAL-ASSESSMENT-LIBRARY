@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Warehouse Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[Warehouse Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Record a Movement</a>
+  <a href="inventory_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+  <!-- CHANGE: numbers -->
+  <div class="row">
+    <div class="box"><h2>3</h2><p>Products</p></div>
+    <div class="box"><h2>[Number]</h2><p>Low stock</p></div>
+    <div class="box"><h2>[Number]</h2><p>Suppliers</p></div>
+  </div>
+
+  <!-- CHANGE: products, categories and reorder levels -->
+  <h2>Stock List</h2>
+  <table>
+    <tr><th>Product</th><th>Category</th><th>Reorder level</th></tr>
+    <tr><td>Paper</td><td>[Category]</td><td>[Number]</td></tr>
+    <tr><td>Pens</td><td>[Category]</td><td>[Number]</td></tr>
+    <tr><td>Folders</td><td>[Category]</td><td>[Number]</td></tr>
+  </table>
+
+  <div class="row under">
+    <img class="photo" src="main.jpg" alt="Warehouse photo">
+    <div class="box">
+      <h2>Stock in and stock out</h2>
+      <p>[Write a short description here.]</p>
+      <a class="button" href="#page2">Record</a>
+      <p class="offer">[Offer or news text]</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 2: DETAILS AND FORM -->
+<section id="page2">
+<div class="row">
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Record a Movement</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="phone">Phone</label>
+  <input type="text" id="phone" name="phone" required>
+  <label for="product">Product</label>
+  <select id="product" name="product" required>
+    <option value="">Choose</option>
+    <option>Paper</option>
+    <option>Pens</option>
+    <option>Folders</option>
+  </select>
+  <label for="movement_type">Movement Type</label>
+  <select id="movement_type" name="movement_type" required>
+    <option value="">Choose</option>
+    <option>IN</option>
+    <option>OUT</option>
+  </select>
+  <label for="quantity">Quantity</label>
+  <input type="number" id="quantity" name="quantity"
+         min="1" required>
+
+  <button type="submit" name="save">Record</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+</div>
+
+<div class="box">
+<!-- CHANGE: help text -->
+<div class="in">
+  <h2>IN</h2>
+  <p>New stock comes in. The number goes up.</p>
+</div>
+<div class="out">
+  <h2>OUT</h2>
+  <p>Stock goes out. The number goes down.</p>
+</div>
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Movement</h2>
+<form action="form.php" method="POST">
+  <label for="movement_id">Movement ID</label>
+  <input type="number" id="movement_id" name="movement_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+<p>Delete removes the record only. It does not change the stock.
+   To correct the stock, record a new movement.</p>
+<p><a href="#page1">Back to Home</a></p>
+</div>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

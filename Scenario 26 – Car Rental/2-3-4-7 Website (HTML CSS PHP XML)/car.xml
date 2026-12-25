@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<rentals>
+  <rental id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <car>Car 1 Small</car>
+    <pickup_date>2027-02-10</pickup_date>
+    <return_date>2027-02-13</return_date>
+  </rental>
+  <rental id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <car>Car 2 Family</car>
+    <pickup_date>2027-02-10</pickup_date>
+    <return_date>2027-02-13</return_date>
+  </rental>
+</rentals>

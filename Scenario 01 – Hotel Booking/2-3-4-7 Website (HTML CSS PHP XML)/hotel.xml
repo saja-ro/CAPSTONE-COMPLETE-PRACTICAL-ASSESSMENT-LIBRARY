@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<bookings>
+  <booking id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <room>Room 101 Single</room>
+    <check_in>2027-02-10</check_in>
+    <check_out>2027-02-12</check_out>
+  </booking>
+  <booking id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <room>Room 102 Double</room>
+    <check_in>2027-02-10</check_in>
+    <check_out>2027-02-12</check_out>
+  </booking>
+</bookings>

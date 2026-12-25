@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Business name] - Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <h1>[Business name]</h1>
+    </header>
+    <nav>
+        <a href="services.html">Home</a>
+        <a href="services.html#list" class="active">Services</a>
+        <a href="service_history.php">My Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <aside>
+            <h2>Departments</h2>
+            <ul>
+                <li><a href="#list">[DepartmentName]</a></li>
+                <li><a href="#list">[DepartmentName]</a></li>
+                <li><a href="#list">[DepartmentName]</a></li>
+            </ul>
+        </aside>
+        <section id="list">
+            <h2>Services</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-img">Image</div>
+                    <h3>[ServiceName]</h3>
+                    <p>[DepartmentName]</p>
+                    <p>[Price] · [DurationMinutes] min</p>
+                    <p>ID: [ServiceID]</p>
+                    <a href="#form" class="button">Book</a>
+                </article>
+            </div>
+        </section>
+        <div class="row">
+            <div class="w60">
+                <section id="form">
+                    <h2>Book a Service</h2>
+                    <form action="book_service.php" method="POST">
+                        <label for="patient_id">Patient ID</label>
+                        <input type="number" id="patient_id" name="patient_id" min="1" required>
+                        <label for="service_id">Service ID</label>
+                        <input type="number" id="service_id" name="service_id" min="1" required>
+                        <label for="service_date">Service date</label>
+                        <input type="date" id="service_date" name="service_date" required>
+                        <label for="service_time">Time</label>
+                        <input type="time" id="service_time" name="service_time" required>
+                        <button type="submit">Book Service</button>
+                        <button type="reset" class="clear">Clear</button>
+                    </form>
+                </section>
+            </div>
+            <div class="w40">
+                <section>
+                    <h2>Messages</h2>
+                    <div class="applet-area">
+                        <p>Java Applet message area – shown by book_service.php when the request is refused.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>Contact: [phone] | [email]</div>
+        <div>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

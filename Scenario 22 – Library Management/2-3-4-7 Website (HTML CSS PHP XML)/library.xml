@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<loans>
+  <loan id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <book>Science Book</book>
+    <loan_date>2027-02-01</loan_date>
+    <due_date>2027-02-14</due_date>
+  </loan>
+  <loan id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <book>History Book</book>
+    <loan_date>2027-02-01</loan_date>
+    <due_date>2027-02-14</due_date>
+  </loan>
+</loans>

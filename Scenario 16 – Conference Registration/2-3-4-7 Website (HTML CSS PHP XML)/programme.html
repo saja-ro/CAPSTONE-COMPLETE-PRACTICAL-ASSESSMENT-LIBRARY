@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Business name] - Programme</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <h1>[Business name]</h1>
+    </header>
+    <nav>
+        <a href="programme.html">Home</a>
+        <a href="programme.html#list" class="active">Programme</a>
+        <a href="my_agenda.php">My Agenda</a>
+        <a href="contact.html">Venue</a>
+    </nav>
+    <main>
+        <section class="banner">
+            <h2>[Conference name] – Programme</h2>
+            <p>Register for each session you want to attend.</p>
+        </section>
+        <div class="row">
+            <div class="w70">
+                <section id="list">
+                    <h2>Programme</h2>
+                    <table>
+                        <tr>
+                            <th>SessionID</th>
+                            <th>SessionTitle</th>
+                            <th>SpeakerName</th>
+                            <th>SessionDate</th>
+                            <th>Seats</th>
+                        </tr>
+                        <tr>
+                            <td>[SessionID]</td>
+                            <td>[SessionTitle]</td>
+                            <td>[SpeakerName]</td>
+                            <td>[SessionDate]</td>
+                            <td>[Seats]</td>
+                        </tr>
+                    </table>
+                </section>
+            </div>
+            <div class="w30">
+                <section class="image-area">
+                    <img src="images/venue.jpg" alt="Venue map">
+                </section>
+            </div>
+        </div>
+        <div class="row">
+            <div class="w45">
+                <section id="form">
+                    <h2>Session Registration</h2>
+                    <form action="register_session.php" method="POST">
+                        <label for="attendee_id">Attendee ID</label>
+                        <input type="number" id="attendee_id" name="attendee_id" min="1" required>
+                        <label for="session_id">Session ID</label>
+                        <input type="number" id="session_id" name="session_id" min="1" required>
+                        <button type="submit">Register</button>
+                        <button type="reset" class="clear">Clear</button>
+                    </form>
+                </section>
+            </div>
+            <div class="w55">
+                <section>
+                    <h2>Messages</h2>
+                    <div class="applet-area">
+                        <p>Java Applet message area – shown by register_session.php when the request is refused.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>Contact: [phone] | [email]</div>
+        <div>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

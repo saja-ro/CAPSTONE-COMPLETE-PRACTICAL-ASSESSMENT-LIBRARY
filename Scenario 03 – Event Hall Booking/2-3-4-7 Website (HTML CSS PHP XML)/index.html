@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Events Venue Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[Events Venue Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Book a Hall</a>
+  <a href="eventhall_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+  <!-- CHANGE: main text -->
+  <div class="banner">
+    <h2>Find the right hall for your event</h2>
+    <p>[Write a short description here.]</p>
+    <a class="button" href="#page2">Book Hall</a>
+  </div>
+
+  <!-- CHANGE: hall names, guests and prices -->
+  <div class="row">
+    <div class="box">
+      <h2>Our Halls</h2>
+      <table>
+        <tr><th>Hall</th><th>Most guests</th><th>Price</th></tr>
+        <tr><td>Hall A</td><td>100</td><td>[Price]</td></tr>
+        <tr><td>Hall B</td><td>200</td><td>[Price]</td></tr>
+        <tr><td>Hall C</td><td>300</td><td>[Price]</td></tr>
+      </table>
+    </div>
+    <img class="photo" src="main.jpg" alt="Hall photo">
+  </div>
+
+  <!-- CHANGE: facilities -->
+  <div class="row">
+    <div class="box">[Facility 1]</div>
+    <div class="box">[Facility 2]</div>
+    <div class="box">[Facility 3]</div>
+    <div class="box">[Facility 4]</div>
+  </div>
+
+  <p class="offer">[Offer or news text]</p>
+</section>
+
+<!-- PAGE 2: DETAILS AND FORM -->
+<section id="page2">
+<div class="row">
+<div class="box">
+<!-- CHANGE: hall details -->
+<img class="item" src="hall.jpg" alt="Hall photo">
+<h2>Hall Details</h2>
+<p>Hall A: 1 to 100 guests</p>
+<p>Hall B: 1 to 200 guests</p>
+<p>Hall C: 1 to 300 guests</p>
+<h2>How to Book</h2>
+<p>1. Check the number of guests.</p>
+<p>2. Choose the date and the start time.</p>
+<p>3. Send the form and keep the Booking ID.</p>
+</div>
+
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Book a Hall</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="hall">Hall</label>
+  <select id="hall" name="hall" required>
+    <option value="">Choose</option>
+    <option>Hall A</option>
+    <option>Hall B</option>
+    <option>Hall C</option>
+  </select>
+  <label for="event_date">Event Date</label>
+  <input type="date" id="event_date" name="event_date" required>
+  <label for="start_time">Start Time</label>
+  <input type="time" id="start_time" name="start_time" required>
+  <label for="guests">Guests</label>
+  <input type="number" id="guests" name="guests"
+         min="1" required>
+
+  <button type="submit" name="save">Book Hall</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+</div>
+</div>
+
+<div class="row">
+<div class="box">
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Booking</h2>
+<form action="form.php" method="POST">
+  <label for="booking_id">Booking ID</label>
+  <input type="number" id="booking_id" name="booking_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+</div>
+<div class="box">
+<p>[Information: event rules, payment]</p>
+<p><a href="#page1">Back to Home</a></p>
+</div>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

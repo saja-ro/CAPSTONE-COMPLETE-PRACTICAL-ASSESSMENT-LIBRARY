@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Clothing Store Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[Clothing Store Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Order Clothes</a>
+  <a href="clothing_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+<div class="row">
+  <!-- CHANGE: categories -->
+  <div class="side">
+    <h2>Categories</h2>
+    <a href="#page2">Women</a>
+    <a href="#page2">Men</a>
+    <a href="#page2">Kids</a>
+  </div>
+
+  <div class="main">
+    <p class="offer">[Offer or news text]</p>
+    <h2>New Collection</h2>
+    <!-- CHANGE: image names, products and prices -->
+    <div class="row">
+      <div class="box">
+        <img class="item" src="item1.jpg" alt="T-shirt photo">
+        <h3>T-shirt</h3>
+        <p>[Price] Sizes: S, M, L</p>
+        <a href="#page2">Choose size</a>
+      </div>
+      <div class="box">
+        <img class="item" src="item2.jpg" alt="Jeans photo">
+        <h3>Jeans</h3>
+        <p>[Price] Sizes: S, M, L</p>
+        <a href="#page2">Choose size</a>
+      </div>
+      <div class="box">
+        <img class="item" src="item3.jpg" alt="Jacket photo">
+        <h3>Jacket</h3>
+        <p>[Price] Sizes: S, M, L</p>
+        <a href="#page2">Choose size</a>
+      </div>
+    </div>
+    <a class="button" href="#page2">Place Order</a>
+  </div>
+</div>
+</section>
+
+<!-- PAGE 2: DETAILS AND FORM -->
+<section id="page2">
+<div class="row">
+<div class="box">
+<!-- CHANGE: product details -->
+<img class="item" src="item1.jpg" alt="Product photo">
+<h2>Product Details</h2>
+<p>[Material and colour]</p>
+<p>[Price]</p>
+</div>
+
+<div class="box">
+<!-- CHANGE: size guide -->
+<h2>Size Guide</h2>
+<table>
+  <tr><th>Size</th><th>Chest</th><th>Waist</th></tr>
+  <tr><td>S</td><td>[cm]</td><td>[cm]</td></tr>
+  <tr><td>M</td><td>[cm]</td><td>[cm]</td></tr>
+  <tr><td>L</td><td>[cm]</td><td>[cm]</td></tr>
+</table>
+<p>[Delivery and return rules]</p>
+<p><a href="#page1">Back to Home</a></p>
+</div>
+
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Order Clothes</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="product">Product</label>
+  <select id="product" name="product" required>
+    <option value="">Choose</option>
+    <option>T-shirt</option>
+    <option>Jeans</option>
+    <option>Jacket</option>
+  </select>
+  <label for="size">Size</label>
+  <select id="size" name="size" required>
+    <option value="">Choose</option>
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+  </select>
+  <label for="quantity">Quantity</label>
+  <input type="number" id="quantity" name="quantity"
+         min="1" required>
+
+  <button type="submit" name="save">Place Order</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+</div>
+</div>
+
+<div class="box">
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Order</h2>
+<form action="form.php" method="POST">
+  <label for="order_id">Order ID</label>
+  <input type="number" id="order_id" name="order_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+<p>Delete removes the order only. It does not change the stock.</p>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

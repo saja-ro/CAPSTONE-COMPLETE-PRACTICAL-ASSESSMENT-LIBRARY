@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Apartments Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[Apartments Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Reserve an Apartment</a>
+  <a href="apartment_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+  <div class="row">
+    <!-- CHANGE: image name and text -->
+    <img class="photo" src="main.jpg" alt="Apartment photo">
+    <div class="box">
+      <h2>Find your next apartment</h2>
+      <p>[Write a short description here.]</p>
+      <a class="button" href="#page2">Reserve</a>
+    </div>
+  </div>
+
+  <!-- CHANGE: item names, text and prices -->
+  <div class="row">
+    <div class="box">
+      <h3>A1 Studio</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+    <div class="box">
+      <h3>B2 One Bedroom</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+    <div class="box">
+      <h3>C3 Two Bedrooms</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+  </div>
+
+  <p class="offer">[Offer or news text]</p>
+</section>
+
+<!-- PAGE 2: FORM -->
+<section id="page2">
+<div class="row">
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Reserve an Apartment</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="apartment">Apartment</label>
+  <select id="apartment" name="apartment" required>
+    <option value="">Choose</option>
+    <option>A1 Studio</option>
+    <option>B2 One Bedroom</option>
+    <option>C3 Two Bedrooms</option>
+  </select>
+  <label for="start_date">Start Date</label>
+  <input type="date" id="start_date" name="start_date" required>
+  <label for="end_date">End Date</label>
+  <input type="date" id="end_date" name="end_date" required>
+
+  <button type="submit" name="save">Reserve</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+</div>
+
+<div class="box">
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Reservation</h2>
+<form action="form.php" method="POST">
+  <label for="reservation_id">Reservation ID</label>
+  <input type="number" id="reservation_id" name="reservation_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+
+<p>[Help text: how to fill in the form]</p>
+<p><a href="#page1">Back to Home</a></p>
+<p>[Information: opening hours, prices, rules]</p>
+</div>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Clinic Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[Clinic Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Book an Appointment</a>
+  <a href="clinic_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+  <div class="row">
+    <!-- CHANGE: image name and text -->
+    <img class="photo" src="main.jpg" alt="Appointment Type photo">
+    <div class="box">
+      <h2>Book your visit to the clinic</h2>
+      <p>[Write a short description here.]</p>
+      <a class="button" href="#page2">Book Appointment</a>
+    </div>
+  </div>
+
+  <!-- CHANGE: item names, text and prices -->
+  <div class="row">
+    <div class="box">
+      <h3>General Check-up</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+    <div class="box">
+      <h3>Dental Check-up</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+    <div class="box">
+      <h3>Eye Test</h3>
+      <p>[Details and price]</p>
+      <a href="#page2">View</a>
+    </div>
+  </div>
+
+  <p class="offer">[Offer or news text]</p>
+</section>
+
+<!-- PAGE 2: FORM -->
+<section id="page2">
+<div class="row">
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Book an Appointment</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="service">Appointment Type</label>
+  <select id="service" name="service" required>
+    <option value="">Choose</option>
+    <option>General Check-up</option>
+    <option>Dental Check-up</option>
+    <option>Eye Test</option>
+  </select>
+  <label for="appointment_date">Appointment Date</label>
+  <input type="date" id="appointment_date"
+         name="appointment_date" required>
+  <label for="appointment_time">Appointment Time</label>
+  <input type="time" id="appointment_time"
+         name="appointment_time" required>
+
+  <button type="submit" name="save">Book Appointment</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+</div>
+
+<div class="box">
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Appointment</h2>
+<form action="form.php" method="POST">
+  <label for="appointment_id">Appointment ID</label>
+  <input type="number" id="appointment_id" name="appointment_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+
+<p>[Help text: how to fill in the form]</p>
+<p><a href="#page1">Back to Home</a></p>
+<p>[Information: opening hours, prices, rules]</p>
+</div>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[Website Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>[Website Name]</h1>
+</header>
+
+<section>
+  <h2>[Form Title]</h2>
+
+  <!-- CHANGE: the PHP file that receives the data -->
+  <form action="form.php" method="POST">
+
+    <!-- CHANGE: label, id and name -->
+    <label for="INPUT_1">[Label 1]</label>
+    <input type="text" id="INPUT_1" name="INPUT_1" required>
+
+    <label for="INPUT_2">[Label 2]</label>
+    <input type="email" id="INPUT_2" name="INPUT_2" required>
+
+    <label for="INPUT_3">[Label 3]</label>
+    <input type="date" id="INPUT_3" name="INPUT_3" required>
+
+    <button type="submit" name="save">Save</button>
+  </form>
+</section>
+</body>
+</html>

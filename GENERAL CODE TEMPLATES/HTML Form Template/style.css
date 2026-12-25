@@ -1,0 +1,26 @@
+/* CHANGE: use your storyboard colours */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #23303F;
+  background-color: #F5F9FD;
+}
+header {
+  padding: 20px;
+  color: white;
+  background-color: #1F5FA8;
+}
+section { padding: 20px; }
+label { display: block; }
+input {
+  width: 300px;
+  padding: 8px;
+  margin: 5px 0 15px;
+}
+button {
+  display: block;
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  background-color: #1F5FA8;
+}

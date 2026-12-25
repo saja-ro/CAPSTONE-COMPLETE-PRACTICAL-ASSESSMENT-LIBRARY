@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Business name] - Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <h1>[Business name]</h1>
+    </header>
+    <nav>
+        <a href="catalogue.html">Home</a>
+        <a href="catalogue.html#list" class="active">Catalogue</a>
+        <a href="customer_orders.php">My Orders</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <div class="row">
+            <div class="w50">
+                <aside>
+                    <h2>Sections</h2>
+                    <ul>
+                        <li><a href="#list">Books</a></li>
+                        <li><a href="#list">Stationery</a></li>
+                    </ul>
+                </aside>
+            </div>
+            <div class="w50">
+                <section>
+                    <h2>Back to school</h2>
+                    <p>All prices include tax – values from the data file.</p>
+                </section>
+            </div>
+        </div>
+        <section id="list">
+            <h2>Catalogue</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-img">Image</div>
+                    <h3>[ItemName]</h3>
+                    <p>[ItemType]</p>
+                    <p>[Price]</p>
+                    <p>ID: [ItemID]</p>
+                    <a href="#form" class="button">Buy</a>
+                </article>
+            </div>
+        </section>
+        <div class="row">
+            <div class="w35">
+                <section>
+                    <h2>Buying</h2>
+                    <ol>
+                        <li>Find the item ID</li>
+                        <li>Enter your customer ID</li>
+                        <li>Enter quantity</li>
+                        <li>Press Buy</li>
+                    </ol>
+                </section>
+            </div>
+            <div class="w35">
+                <section id="form">
+                    <h2>Buy Items</h2>
+                    <form action="buy.php" method="POST">
+                        <label for="customer_id">Customer ID</label>
+                        <input type="number" id="customer_id" name="customer_id" min="1" required>
+                        <label for="item_id">Item ID</label>
+                        <input type="number" id="item_id" name="item_id" min="1" required>
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" name="quantity" min="1" required>
+                        <button type="submit">Buy</button>
+                        <button type="reset" class="clear">Clear</button>
+                    </form>
+                </section>
+            </div>
+            <div class="w30">
+                <section>
+                    <h2>Messages</h2>
+                    <div class="applet-area">
+                        <p>Java Applet message area – shown by buy.php when the request is refused.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>Contact: [phone] | [email]</div>
+        <div>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<tickets>
+  <ticket id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <event_name>Concert</event_name>
+    <event_date>2027-02-10</event_date>
+    <seats>2</seats>
+  </ticket>
+  <ticket id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <event_name>Exhibition</event_name>
+    <event_date>2027-02-10</event_date>
+    <seats>2</seats>
+  </ticket>
+</tickets>

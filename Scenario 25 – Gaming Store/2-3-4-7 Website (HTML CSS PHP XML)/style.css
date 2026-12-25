@@ -1,0 +1,57 @@
+/* CHANGE: use your storyboard colours */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1F2937;
+  background-color: #F4F6F8;
+}
+header {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  color: white;
+  background-color: #6D28D9;
+}
+/* The menu stays at the top of both pages */
+nav {
+  position: sticky;
+  top: 0;
+  padding: 12px;
+  background-color: #E5E7EB;
+}
+a { color: #6D28D9; margin-right: 25px; }
+section { padding: 55px 20px 20px; }
+footer {
+  padding: 15px;
+  color: white;
+  background-color: #1F2937;
+}
+footer a { color: white; }
+
+/* Boxes side by side */
+.row { display: flex; gap: 20px; margin-bottom: 20px; }
+.box { flex: 1; padding: 20px; background-color: white; }
+.photo { width: 45%; height: 260px; background-color: #D1D5DB; }
+.offer { padding: 25px; background-color: #FDE68A; }
+
+/* Form */
+label { display: block; }
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 12px;
+  box-sizing: border-box;
+}
+button, .button {
+  padding: 10px 20px;
+  border: none;
+  font-size: 16px;
+  color: white;
+  background-color: #6D28D9;
+}
+.cancel { background-color: #6B7280; }
+.delete { background-color: #B42318; }
+
+/* Table of the XML records */
+table { width: 100%; background-color: white; }
+th, td { padding: 8px; border: 1px solid #9CA3AF; }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[College Name]</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- CHANGE: logo image and website name -->
+<header>
+  <img src="logo.png" alt="Logo" width="60" height="60">
+  <h1>[College Name]</h1>
+</header>
+
+<!-- CHANGE: link names and the XML file name -->
+<nav>
+  <a href="index.html#page1">Home</a>
+  <a href="index.html#page2">Register for a Course</a>
+  <a href="course_xml.php">Records</a>
+  <a href="index.html#contact">Contact</a>
+</nav>
+
+<!-- PAGE 1: HOME -->
+<section id="page1">
+  <!-- CHANGE: main text -->
+  <h2>Available Courses</h2>
+  <p>[Write a short description here.]</p>
+
+  <!-- CHANGE: courses, dates and places -->
+  <table>
+    <tr><th>Course</th><th>Start date</th><th>Places</th>
+        <th>Open the form</th></tr>
+    <tr><td>Web Design</td><td>[Date]</td><td>20</td>
+        <td><a href="#page2">View</a></td></tr>
+    <tr><td>Database Basics</td><td>[Date]</td><td>15</td>
+        <td><a href="#page2">View</a></td></tr>
+    <tr><td>Java Programming</td><td>[Date]</td><td>2</td>
+        <td><a href="#page2">View</a></td></tr>
+  </table>
+  <p><a class="button" href="#page2">Register</a></p>
+
+  <!-- CHANGE: rules and dates -->
+  <div class="row">
+    <div class="box">
+      <h2>Rules</h2>
+      <p>1. Register one time for each course.</p>
+      <p>2. A full course is closed.</p>
+    </div>
+    <div class="box">
+      <h2>Important Dates</h2>
+      <p>Registration opens: [Date]</p>
+      <p>Registration closes: [Date]</p>
+    </div>
+  </div>
+
+  <p class="offer">[Offer or news text]</p>
+</section>
+
+<!-- PAGE 2: DETAILS AND FORM -->
+<section id="page2">
+<h2>Course Details</h2>
+<!-- CHANGE: course details -->
+<div class="row">
+  <div class="box">
+    <h3>Web Design</h3>
+    <p>[Days and time]</p>
+    <p>20 places</p>
+  </div>
+  <div class="box">
+    <h3>Database Basics</h3>
+    <p>[Days and time]</p>
+    <p>15 places</p>
+  </div>
+  <div class="box">
+    <h3>Java Programming</h3>
+    <p>[Days and time]</p>
+    <p>2 places</p>
+  </div>
+</div>
+
+<div class="row">
+<div class="side">
+<!-- DELETE FORM: sends the ID to form.php -->
+<h2>Delete Registration</h2>
+<form action="form.php" method="POST">
+  <label for="registration_id">Registration ID</label>
+  <input type="number" id="registration_id" name="registration_id"
+         min="1" required>
+  <button type="submit" name="delete" class="delete">Delete</button>
+</form>
+<p><a href="#page1">Back to Home</a></p>
+</div>
+
+<div class="box">
+<!-- FORM: sends the data to form.php -->
+<!-- CHANGE: Form field names for this scenario -->
+<h2>Register for a Course</h2>
+<form action="form.php" method="POST">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="course">Course</label>
+  <select id="course" name="course" required>
+    <option value="">Choose</option>
+    <option>Web Design</option>
+    <option>Database Basics</option>
+    <option>Java Programming</option>
+  </select>
+
+  <button type="submit" name="save">Register</button>
+  <button type="submit" name="cancel" class="cancel"
+          formnovalidate>Cancel</button>
+</form>
+<p>[Help text: how to fill in the form]</p>
+</div>
+</div>
+</section>
+
+<!-- CHANGE: contact details and links -->
+<footer id="contact">
+  <a href="#">FAQs</a>
+  <a href="#">Enquiry Form</a>
+  <a href="#">Social Media</a>
+  <p>[Phone] [Email]</p>
+</footer>
+</body>
+</html>

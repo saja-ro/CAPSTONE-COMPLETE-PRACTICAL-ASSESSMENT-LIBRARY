@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Business name] - Treatments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <h1>[Business name]</h1>
+    </header>
+    <nav>
+        <a href="treatments.html">Home</a>
+        <a href="treatments.html#list" class="active">Treatments</a>
+        <a href="my_appointments.php">My Appointments</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <section class="image-area">
+            <img src="images/salon.jpg" alt="Salon photo">
+        </section>
+        <div class="row">
+            <div class="w50">
+                <section id="list">
+                    <h2>Price List</h2>
+                    <table>
+                        <tr>
+                            <th>TreatmentID</th>
+                            <th>TreatmentName</th>
+                            <th>DurationMinutes</th>
+                            <th>Price</th>
+                        </tr>
+                        <tr>
+                            <td>[TreatmentID]</td>
+                            <td>[TreatmentName]</td>
+                            <td>[DurationMinutes]</td>
+                            <td>[Price]</td>
+                        </tr>
+                    </table>
+                </section>
+            </div>
+            <div class="w50">
+                <section>
+                    <h2>Free times today</h2>
+                    <table>
+                        <tr>
+                            <th>Treatment</th>
+                            <th>[time]</th>
+                            <th>[time]</th>
+                            <th>[time]</th>
+                        </tr>
+                        <tr>
+                            <td>[TreatmentName]</td>
+                            <td>[Free/Taken]</td>
+                            <td>[Free/Taken]</td>
+                            <td>[Free/Taken]</td>
+                        </tr>
+                    </table>
+                </section>
+            </div>
+        </div>
+        <div class="row">
+            <div class="w55">
+                <section id="form">
+                    <h2>Book a Treatment</h2>
+                    <form action="book_treatment.php" method="POST">
+                        <label for="client_id">Client ID</label>
+                        <input type="number" id="client_id" name="client_id" min="1" required>
+                        <label for="treatment_id">Treatment ID</label>
+                        <input type="number" id="treatment_id" name="treatment_id" min="1" required>
+                        <label for="appointment_date">Date</label>
+                        <input type="date" id="appointment_date" name="appointment_date" required>
+                        <label for="appointment_time">Time</label>
+                        <input type="time" id="appointment_time" name="appointment_time" required>
+                        <button type="submit">Book</button>
+                        <button type="reset" class="clear">Clear</button>
+                    </form>
+                </section>
+            </div>
+            <div class="w45">
+                <section>
+                    <h2>Messages</h2>
+                    <div class="applet-area">
+                        <p>Java Applet message area – shown by book_treatment.php when the request is refused.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>Contact: [phone] | [email]</div>
+        <div>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

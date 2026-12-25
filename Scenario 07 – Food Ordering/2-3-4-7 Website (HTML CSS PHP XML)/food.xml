@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CHANGE: XML element names for this scenario -->
+<orders>
+  <order id="1">
+    <name>Name 1</name>
+    <email>name1@example.com</email>
+    <food_item>Burger</food_item>
+    <quantity>2</quantity>
+    <address>Street 5, House 10</address>
+  </order>
+  <order id="2">
+    <name>Name 2</name>
+    <email>name2@example.com</email>
+    <food_item>Pizza</food_item>
+    <quantity>2</quantity>
+    <address>Street 5, House 10</address>
+  </order>
+</orders>
